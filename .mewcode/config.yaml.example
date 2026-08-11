@@ -1,0 +1,17 @@
+providers:
+  # 可选项目指令：<项目根>/MEWCODE.md → <项目根>/.mewcode/MEWCODE.md → ~/.mewcode/MEWCODE.md。
+  # .mewcode/sessions/ 保存可恢复会话，.mewcode/memory/ 保存项目级长期笔记。
+  # - name: Claude
+  #  protocol: anthropic
+  #  model: claude-sonnet-4-20250514
+  #  api_key: YOUR_ANTHROPIC_API_KEY
+  #  thinking: true
+  #  context_window: 200000
+
+   - name: OpenAI
+     protocol: openai
+     model: gpt-5
+     api_key: YOUR_OPENAI_API_KEY
+     base_url: https://api.openai.com/v1
+     # context_window 单位为 token；未配置时按协议默认值处理
+     context_window: 128000

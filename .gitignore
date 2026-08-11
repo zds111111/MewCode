@@ -1,0 +1,18 @@
+.gradle/
+build/
+.idea/
+*.iml
+
+.mewcode/config.yaml
+.mewcode/settings.local.yaml
+.mewcode/settings.yaml
+.mewcode/sessions/
+.mewcode/memory/
+.mewcode/worktrees/
+.mewcode/agents/
+.mewcode/worktree_session.json
+.mewcode/MEWCODE.md
+
+# 本机开发说明与一次性验收材料不属于公开项目源码。
+AGENTS.md
+docs/ch17/
